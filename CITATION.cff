@@ -24,6 +24,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24102221"
     description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.24302373
+    description: 'Zenodo current version 1.2.0 (2026-11-17): The Riccati Vorticity Estimate M′ ≤ C − kM² Fails for 3D Navier–Stokes on T³: An Explicit Counterexample and a Lean-Checked Audit of the Symplectic-Tether Draft'
 date-released: "2026-11-10"
 license: Apache-2.0
 repository-code: "https://github.com/BenFrohman/ns-tether-key-estimate-refutation"
