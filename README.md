@@ -197,3 +197,9 @@ CC BY 4.0 ([LICENSE-paper](LICENSE-paper)). See [NOTICE](NOTICE) and [CITATION.c
 ## Copyright
 
 © 2026 Benjamin Stanley Frohman.
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- The Riccati Vorticity Estimate M′ ≤ C − kM² Fails for 3D Navier–Stokes on T³: An Explicit Counterexample and a Lean-Checked Audit of the Symplectic-Tether Draft: concept DOI (all versions) [10.5281/zenodo.24102220](https://doi.org/10.5281/zenodo.24102220); current version 1.2.0 (2026-11-17) [10.5281/zenodo.24302373](https://doi.org/10.5281/zenodo.24302373).
