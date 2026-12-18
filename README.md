@@ -15,9 +15,7 @@ Version 1.0.2: [10.5281/zenodo.24102417](https://doi.org/10.5281/zenodo.24102417
 All versions (concept DOI): [10.5281/zenodo.24102220](https://doi.org/10.5281/zenodo.24102220).
 Version 1.0.0: [10.5281/zenodo.24102221](https://doi.org/10.5281/zenodo.24102221).
 
-> **Scope.** This repository does **not** prove or disprove global regularity of the 3D Navier–Stokes
-> equations, and it makes **no claim about the Clay Millennium Problem**. It shows that one specific
-> estimate, used in an earlier unpublished draft of mine, is false in the form that draft used.
+This repository shows that one specific Riccati vorticity estimate, used in an earlier unpublished draft, is false in the form that draft used.
 
 ## In plain English
 
